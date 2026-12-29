@@ -1,0 +1,9 @@
+project: savantenvs/cvmfs
+target: fuzz_pathspec
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_pathspec/testsuite
+cmds:
+  - cmd: /mayhem/build-fuzz/bin/fuzz_pathspec
+    libfuzzer: true
+    timeout: 10

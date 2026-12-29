@@ -1,0 +1,9 @@
+project: savantenvs/cvmfs
+target: fuzz_catalog
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_catalog/testsuite
+cmds:
+  - cmd: /mayhem/build-fuzz/bin/fuzz_catalog @@
+    # file input: a libFuzzer run aborts on its first, empty, input (upstream assert; see harness)
+    timeout: 10

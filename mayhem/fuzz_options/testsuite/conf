@@ -1,0 +1,5 @@
+CVMFS_QUOTA_LIMIT=4000
+CVMFS_HTTP_PROXY="http://a:3128;DIRECT"
+# comment
+export CVMFS_SERVER_URL=http://x/@fqrn@
+CVMFS_REPOSITORIES=a,b

@@ -1,0 +1,9 @@
+project: savantenvs/cvmfs
+target: fuzz_manifest
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_manifest/testsuite
+cmds:
+  - cmd: /mayhem/build-fuzz/bin/fuzz_manifest
+    libfuzzer: true
+    timeout: 10
